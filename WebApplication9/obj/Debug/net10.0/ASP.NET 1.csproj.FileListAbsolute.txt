@@ -1,0 +1,33 @@
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\bin\Debug\net10.0\appsettings.json
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\bin\Debug\net10.0\ASP.NET 1.staticwebassets.runtime.json
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\bin\Debug\net10.0\ASP.NET 1.staticwebassets.endpoints.json
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\bin\Debug\net10.0\ASP.NET 1.exe
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\bin\Debug\net10.0\ASP.NET 1.deps.json
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\bin\Debug\net10.0\ASP.NET 1.runtimeconfig.json
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\bin\Debug\net10.0\ASP.NET 1.dll
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\bin\Debug\net10.0\ASP.NET 1.pdb
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\obj\Debug\net10.0\ASP.NET 1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\obj\Debug\net10.0\ASP.NET 1.AssemblyInfoInputs.cache
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\obj\Debug\net10.0\ASP.NET 1.AssemblyInfo.cs
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\obj\Debug\net10.0\ASP.NET 1.csproj.CoreCompileInputs.cache
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\obj\Debug\net10.0\ASP.NET 1.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\obj\Debug\net10.0\scopedcss\bundle\ASP.NET 1.styles.css
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\obj\Debug\net10.0\compressed\nlmy1fyy18-{0}-3hq6m1jxrq-3hq6m1jxrq.gz
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\obj\Debug\net10.0\compressed\jyi3lid4l6-{0}-c4axck1tew-c4axck1tew.gz
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\obj\Debug\net10.0\ASP.NET 1.dll
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\obj\Debug\net10.0\refint\ASP.NET 1.dll
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\obj\Debug\net10.0\ASP.NET 1.pdb
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\obj\Debug\net10.0\ASP.NET 1.genruntimeconfig.cache
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\obj\Debug\net10.0\ref\ASP.NET 1.dll
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\obj\Debug\net10.0\compressed\jhnaiqg6d8-{0}-yypra9vqtr-yypra9vqtr.gz

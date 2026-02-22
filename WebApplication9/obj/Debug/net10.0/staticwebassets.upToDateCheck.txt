@@ -1,0 +1,6 @@
+wwwroot\index.html
+wwwroot\style.css
+wwwroot\script.js
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\wwwroot\index.html
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\wwwroot\style.css
+C:\Users\Maxym\source\repos\WebApplication9\WebApplication9\wwwroot\script.js

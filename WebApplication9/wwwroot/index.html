@@ -1,0 +1,35 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Кінопошук</title>
+    <link rel="stylesheet" href="style.css" />
+
+</head>
+<body>
+    <main class="wrap">
+        <h1>Кінопшук</h1>
+
+        <div classv="search">
+
+            <input id="title" type="text" placeholder="введи назву фільму"/>
+            <button id="button">Пошук</button>
+        </div>
+
+        <p id ="status"></p>
+
+        <section id="card" class="card" hidden>
+
+            <h2 id="Title"></h2>
+            <p><b>Рік:</b> <span id="Year"></span></p>
+            <p><b>Рейтинг:</b> <span id="Rating"></span></p>
+            <p><b>Тривалість:</b> <span id="Runtime"></span></p>
+            <p><b>Режисер:</b> <span id="Director"></span></p>
+            <p><b>Актори:</b> <span id="Actors"></span></p>
+            <p><b>Опис:</b> <span id="Plot"></span></p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
